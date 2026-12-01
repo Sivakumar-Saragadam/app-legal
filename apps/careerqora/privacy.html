@@ -29,7 +29,7 @@
     <span class="eyebrow">Privacy Policy</span>
     <h1>Your career data, handled with care.</h1>
     <p class="lead">What CareerQora keeps, where it lives, why we need it, and how you can delete it at any time.</p>
-    <p class="meta">Effective and last updated: 30 November 2026</p>
+    <p class="meta">Effective and last updated: 1 December 2026</p>
   </div>
 </section>
 
@@ -38,7 +38,7 @@
 
   <div class="callout">
     <strong>In short:</strong> we keep only what is needed to run the features you use. Your resumes, application
-    tracker, assistant chats and profile photo stay on your iPhone. AI runs on your device with Apple's on-device
+    tracker and assistant chats stay on your iPhone. AI runs on your device with Apple's on-device
     model. We do not sell your information, show ads, or use analytics or tracking tools.
   </div>
 
@@ -79,6 +79,7 @@
           <tr><td data-label="Information"><strong>Account</strong></td><td data-label="Details">Full name, email address, whether your email is verified, and your password stored only as a salted one-way hash (we never see or keep the password itself).</td><td data-label="Why">To create and secure your account</td></tr>
           <tr><td data-label="Information"><strong>Sign-in sessions</strong></td><td data-label="Details">Session records that keep you signed in. They do not record your location or device details.</td><td data-label="Why">To keep you signed in safely</td></tr>
           <tr><td data-label="Information"><strong>Career profile</strong></td><td data-label="Details">What you enter in onboarding and your profile, such as your headline, phone number, city and country, education, work experience, skills, certifications, career preferences (roles, locations, work mode, employment type, salary range) and career goals.</td><td data-label="Why">To personalise jobs, learning and interview practice</td></tr>
+          <tr><td data-label="Information"><strong>Profile photo</strong></td><td data-label="Details">If you add one, a resized copy (JPEG, up to 512 px) kept in private storage. Only you can download it, through links that expire after 5 minutes.</td><td data-label="Why">To show your photo when you sign in on another device</td></tr>
           <tr><td data-label="Information"><strong>Saved jobs</strong></td><td data-label="Details">The job listings you save.</td><td data-label="Why">To show your saved list on any device</td></tr>
           <tr><td data-label="Information"><strong>Learning</strong></td><td data-label="Details">Your learning roadmap, task progress and daily challenge results.</td><td data-label="Why">To track your progress</td></tr>
           <tr><td data-label="Information"><strong>Mock interviews</strong></td><td data-label="Details">The questions, your typed answers and the feedback.</td><td data-label="Why">To show your interview history</td></tr>
@@ -95,7 +96,6 @@
       <li>Resumes you create or import, and their PDF or Word files</li>
       <li>Your job application tracker and its reminders</li>
       <li>Conversations with the AI career assistant</li>
-      <li>Your profile photo</li>
       <li>Some onboarding answers the service does not store, such as skill levels and career interests</li>
     </ul>
     <p>Your sign-in tokens are kept in the iOS Keychain. Deleting the app removes this information from your iPhone,
@@ -120,7 +120,7 @@
         <thead><tr><th>Permission</th><th>Used for</th><th>Required?</th></tr></thead>
         <tbody>
           <tr><td data-label="Permission"><strong>Notifications</strong></td><td data-label="Used for">Reminders you set for job applications. They are scheduled on your iPhone; we do not send push notifications.</td><td data-label="Required?">Optional</td></tr>
-          <tr><td data-label="Permission"><strong>Photos</strong></td><td data-label="Used for">Choosing a profile photo with the system photo picker. The app receives only the photo you pick.</td><td data-label="Required?">Optional</td></tr>
+          <tr><td data-label="Permission"><strong>Photos</strong></td><td data-label="Used for">Choosing a profile photo with the system photo picker. The app receives only the photo you pick. A resized copy is saved to your account (see above).</td><td data-label="Required?">Optional</td></tr>
           <tr><td data-label="Permission"><strong>Files</strong></td><td data-label="Used for">Importing a resume you choose from Files.</td><td data-label="Required?">Optional</td></tr>
           <tr><td data-label="Permission"><strong>Internet</strong></td><td data-label="Used for">Your account, profile, jobs, learning and interviews.</td><td data-label="Required?">Yes</td></tr>
         </tbody>
@@ -144,7 +144,7 @@
   <section class="card" id="services">
     <h2><span class="num">7</span>Services we use</h2>
     <ul>
-      <li><strong>Render</strong> runs our server and <strong>Supabase</strong> hosts our database (Singapore region).
+      <li><strong>Render</strong> runs our server and <strong>Supabase</strong> hosts our database and photo storage (Singapore region).
       They store and process data only to provide these services to us.</li>
       <li><strong>Brevo</strong> sends our verification and password-reset emails, so it receives your email address
       and the code being sent.</li>
@@ -161,7 +161,7 @@
     <p>We keep your information while your account exists. You can delete it yourself at any time in the app under
     <strong>Profile → Your Data</strong>:</p>
     <ul>
-      <li><strong>Delete Profile Data</strong> erases your career profile (personal details, education, experience,
+      <li><strong>Delete Profile Data</strong> erases your career profile (personal details, photo, education, experience,
       skills, certifications and preferences) and keeps your account.</li>
       <li><strong>Delete Account</strong> (confirmed with your password) permanently erases your account and everything
       our server holds about you, including saved jobs, learning progress and mock interviews, and signs you out.</li>
